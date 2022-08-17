@@ -1,3 +1,3 @@
-[1. PC(웹표준)](https://github.com/ts-inicis/INIStdPay-Manual/wiki/)
+[1. PC(웹표준)](https://github.com/kginicis-ts/INIStdPay-Manual/wiki/)
 ---
-[2. 모바일](https://github.com/ts-inicis/Mobile/wiki/)
+[2. 모바일](https://github.com/kginicis-ts/INICIS-Mobile/wiki/)
