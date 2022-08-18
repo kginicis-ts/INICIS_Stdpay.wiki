@@ -1,0 +1,1 @@
+[PC(웹표준) 이슈 가이드](https://github.com/kginicis-ts/INICIS-PC-WebStandard/issues)
