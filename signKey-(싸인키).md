@@ -13,7 +13,7 @@ signKey 란?
 테스트를 완료하고 운영 환경으로 변경할 때, <br> 
 실제 계약하신 상점아이디에 매칭되는 signKey 를 확인하셔서 설정해 주시면 됩니다. 
 
-![image](https://user-images.githubusercontent.com/100749490/185270493-62ef5803-07ce-4677-a9be-05bdcf8ae345.png)
+![image](https://user-images.githubusercontent.com/100749490/185271984-d74cafa5-e9ec-4848-afe9-296d96b80f66.png)
 
 
 
